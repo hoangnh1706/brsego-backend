@@ -1,0 +1,11 @@
+{
+  "name": "backend-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix brse-academy-api run dev",
+    "start": "npm --prefix brse-academy-api run start",
+    "build": "npm --prefix brse-academy-api run build",
+    "install": "npm --prefix brse-academy-api install"
+  }
+}
